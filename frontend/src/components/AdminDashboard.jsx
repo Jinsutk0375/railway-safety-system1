@@ -2,8 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { io } from 'socket.io-client';
 import { Shield, AlertTriangle, Cpu, RefreshCw, Activity } from 'lucide-react';
 
-const SOCKET_URL = 'http://localhost:3001';
-
+const SOCKET_URL = "https://railway-safety-system1.onrender.com";
 export default function AdminDashboard() {
   const [statusData, setStatusData] = useState(null);
   const [socket, setSocket] = useState(null);

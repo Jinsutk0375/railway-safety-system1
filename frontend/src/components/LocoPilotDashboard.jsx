@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { io } from 'socket.io-client';
 import { AlertOctagon, CheckCircle2 } from 'lucide-react';
 
-const SOCKET_URL = 'http://localhost:3001';
+const SOCKET_URL = "https://railway-safety-system1.onrender.com";
 
 export default function LocoPilotDashboard() {
   const [statusData, setStatusData] = useState(null);
